@@ -1,0 +1,68 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Course Explorer</title>
+    <!-- Load the CSS stylesheet-->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Course Explorer</h1>
+
+<!-- Load JSON -->
+<div id="load-area">
+    <h2>Load Courses (JSON)</h2>
+    <input type="file" id="fileInput" accept=".json">
+    <p id="error" class="error"></p>
+</div>
+
+<!-- Filters -->
+<div id="filters">
+    <h2>Sort and Filter</h2>
+
+    <label>Department:
+        <select id="filter-dept"></select>
+    </label>
+
+    <label>Level:
+        <select id="filter-level"></select>
+    </label>
+
+    <label>Credits:
+        <select id="filter-credits"></select>
+    </label>
+
+    <label>Instructor:
+        <select id="filter-instructor"></select>
+    </label>
+
+    <label>Sort By:
+        <select id="sort-by">
+            <option value="none">None</option>
+            <option value="id-asc">ID (A–Z)</option>
+            <option value="id-desc">ID (Z–A)</option>
+            <option value="title-asc">Title (A–Z)</option>
+            <option value="title-desc">Title (Z–A)</option>
+            <option value="semester-asc">Semester (Earliest first)</option>
+            <option value="semester-desc">Semester (Latest first)</option>
+        </select>
+    </label>
+</div>
+
+<!-- Left list -->
+<div id="container">
+    <div id="course-list"></div>
+
+    <!-- Right panel -->
+    <div id="details">
+        <h2>Course Details</h2>
+        <div id="details-content">Select a course.</div>
+    </div>
+</div>
+
+<!-- Run script.js-->
+<script src="script.js"></script>
+</body>
+</html>
